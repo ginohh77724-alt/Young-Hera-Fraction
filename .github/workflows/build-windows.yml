@@ -15,7 +15,7 @@ jobs:
 
       - name: Configure CMake
         working-directory: YH-Drill-Fraction/YH-Drill-Fraction
-        run: cmake -B build -G "Visual Studio 17 2022" -A x64
+        run: cmake -B build -A x64
 
       - name: Build Release
         working-directory: YH-Drill-Fraction/YH-Drill-Fraction
